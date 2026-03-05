@@ -1,0 +1,10 @@
+{
+    "concurrency": {
+        "max_http_threads": 20,
+        "max_openai_threads": 10
+    },
+    "openai": {
+        "model": "gpt-5-nano",
+        "timeout": 30
+    }
+}
