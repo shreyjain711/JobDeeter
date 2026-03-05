@@ -5,6 +5,9 @@ import os
 from bs4 import BeautifulSoup
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlparse, parse_qsl, urlencode, urlunparse
+import json
+from jobspy import scrape_jobs
+from concurrent.futures import ThreadPoolExecutor
 
 
 def get_markdown_tables(file_path):
@@ -175,6 +178,103 @@ def load_past_s0_records(path='data/s0_out.json'):
         print(f"Could not load past s0 records: {e}")
         return {}
 
+def fetch_jobspy_category(query):
+    """Fetch jobs from jobspy for a single query dictionary."""
+    print(f"Scraping JobSpy for '{query['search_term']}'...", flush=True)
+    try:
+        jobs = scrape_jobs(
+            site_name=["indeed", "linkedin", "glassdoor"],
+            search_term=query["search_term"],
+            location="United States",
+            results_wanted=50,
+            hours_old=72,
+            country_alp2="US",
+            verbose=0
+        )
+        if len(jobs) == 0:
+            return None
+            
+        jobs = jobs.rename(columns={
+            'company': 'Company',
+            'title': 'Role',
+            'location': 'Location',
+            'job_url': 'Link',
+            'date_posted': 'Posted Date'
+        })
+        
+        jobs['Category'] = query['Category']
+        jobs['JobType'] = query['JobType']
+        jobs['Source'] = 'JobSpy'
+        
+        # Keep only important columns if they exist
+        cols = ['Company', 'Role', 'Location', 'Posted Date', 'Link', 'Category', 'JobType', 'Source']
+        avail_cols = [c for c in cols if c in jobs.columns]
+        return jobs[avail_cols]
+    except Exception as e:
+        print(f"Error scraping {query['search_term']}: {e}")
+        return None
+
+def fetch_all_jobspy():
+    """Run all jobspy queries in parallel."""
+    queries = [
+        {"search_term": "software engineer new grad", "Category": "Software Engineering", "JobType": "FTE"},
+        {"search_term": "product manager new grad", "Category": "Product Management", "JobType": "FTE"},
+        {"search_term": "data scientist new grad", "Category": "Data Science", "JobType": "FTE"},
+        {"search_term": "quantitative researcher", "Category": "Quantitative Finance", "JobType": "FTE"},
+        {"search_term": "hardware engineer new grad", "Category": "Hardware Engineering", "JobType": "FTE"},
+
+        {"search_term": "software engineer intern", "Category": "Software Engineering", "JobType": "Intern"},
+        {"search_term": "product manager intern", "Category": "Product Management", "JobType": "Intern"},
+        {"search_term": "data scientist intern", "Category": "Data Science", "JobType": "Intern"},
+        {"search_term": "quantitative intern", "Category": "Quantitative Finance", "JobType": "Intern"},
+        {"search_term": "hardware engineer intern", "Category": "Hardware Engineering", "JobType": "Intern"},
+    ]
+    
+    all_dfs = []
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        for df in executor.map(fetch_jobspy_category, queries):
+            if df is not None:
+                all_dfs.append(df)
+                
+    if not all_dfs:
+        return pd.DataFrame()
+        
+    combined = pd.concat(all_dfs, ignore_index=True)
+    today_midnight_utc = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
+    combined['Posted Date'] = pd.to_datetime(combined.get('Posted Date', today_midnight_utc), errors='coerce').dt.tz_localize(None).dt.tz_localize('UTC').dt.normalize().fillna(today_midnight_utc)
+    return combined
+
+def deduplicate_stage0(df):
+    """Robust deduplication logic using Link and Company+Role combinations."""
+    print(f"Before deduplication: {len(df)} jobs")
+    # Empty links count as duplicates if they are literally empty strings, but let's give them a unique temp marker
+    # Or just replace empty with a random string temporarily so they don't dedupe against each other just for empty link
+    df['Link_clean'] = df['Link'].fillna('').astype(str).str.strip()
+    
+    # 1. Dedup by non-empty Link
+    non_empty_link_mask = df['Link_clean'] != ''
+    valid_links = df[non_empty_link_mask]
+    empty_links = df[~non_empty_link_mask]
+    
+    valid_links = valid_links.drop_duplicates(subset=['Link_clean'], keep='first')
+    df = pd.concat([valid_links, empty_links], ignore_index=True)
+    
+    # 2. Dedup by Company + Role
+    df['Company_lower'] = df['Company'].astype(str).str.lower().str.strip()
+    df['Role_lower'] = df.get('Role', df.get('Title', '')).astype(str).str.lower().str.strip()
+    
+    # Optional: prioritize Github Markdown ('Source' != 'JobSpy') by sorting
+    if 'Source' in df.columns:
+        df = df.sort_values('Source') # 'Github'/'Markdown' or NaN comes before 'JobSpy'
+        
+    df = df.drop_duplicates(subset=['Company_lower', 'Role_lower'], keep='first')
+    
+    # Cleanup temp columns
+    df = df.drop(columns=['Link_clean', 'Company_lower', 'Role_lower'])
+    
+    print(f"After deduplication: {len(df)} jobs")
+    return df
+
 def update_dfs_stage0():
     intern_tables = get_markdown_tables('data/interns_list.md')
     fte_tables = get_markdown_tables('data/fte_list.md')
@@ -185,7 +285,18 @@ def update_dfs_stage0():
     for k, d in intern_data.items(): print(k, len(d))
 
     current_df = merge_to_master(fte_data, intern_data)
+    current_df['Source'] = 'Github'
+    
+    jobspy_df = fetch_all_jobspy()
+    if len(jobspy_df) > 0:
+        current_df = pd.concat([current_df, jobspy_df], ignore_index=True)
+        
+    # Standardize Role vs Title (GitHub script used to use 'Category' sometimes, let's make sure 'Role' exists)
+    if 'Title' in current_df.columns and 'Role' not in current_df.columns:
+        current_df['Role'] = current_df['Title']
+        
     current_df['Link'] = current_df['Link'].apply(clean_link)
+    current_df = deduplicate_stage0(current_df)
 
     now = datetime.now(timezone.utc).isoformat()
     past_records = load_past_s0_records()

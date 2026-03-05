@@ -1,0 +1,666 @@
+,id,site,job_url,job_url_direct,title,company,location,date_posted,job_type,salary_source,interval,min_amount,max_amount,currency,is_remote,job_level,job_function,listing_type,emails,description,company_industry,company_url,company_logo,company_url_direct,company_addresses,company_num_employees,company_revenue,company_description,skills,experience_range,company_rating,company_reviews_count,vacancy_count,work_from_home_type
+0,in-dc57acef808ca3a5,indeed,https://www.indeed.com/viewjob?jk=dc57acef808ca3a5,https://jobs.ashbyhq.com/illumio/c2eb258c-3a3f-4c53-91d6-0bb18f825c1b?utm_source=Wgj0NDywY4,"Staff Engineer, Container Security",Illumio,"Sunnyvale, CA, US",2026-03-03,fulltime,direct_data,yearly,194000.0,233000.0,USD,False,,,,,"**Onwards Together!**
+---------------------
+
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi\-cloud environments – stopping the spread of attacks before they become disasters.  
+
+  
+
+Recognized as a Leader in the Forrester Wave for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+**Our Team's Vision:**
+----------------------
+
+
+Our Engineering team is driven by a culture that thrives on visionary leadership, autonomy, and ownership, creating a dynamic synergy that drives us forward in the ever\-evolving landscape of cybersecurity.
+
+
+When you join our team, you become part of the leader in Zero Trust Segmentation. You'll work with a cutting\-edge technology stack that spans operating systems, distributed applications, and immersive UI/visualization tools.
+
+
+We're shaping the future of cybersecurity. And together, we will continue to build world\-class products—led by people with different perspectives, backgrounds, and a commitment to innovation in a time when the world faces its greatest cybersecurity threats in history.
+
+
+**Your Impact:**
+----------------
+
+* You will build a new, unprecedented way to orchestrate Zero Trust Segmentation down to the application / pod level, identifying easily blocking pathways of attacks in the container ecosystem
+* You will understand and enhance modern container platforms such as Kubernetes, Istio, OpenShift, AKS, EKS, GKE etc.
+* You will have the opportunity to own and design critical features and subsystems, work out all the details, and defend the design before your peers.
+* You will deliver a rock\-solid implementation that is elegant, simple, scalable, stable, secure, and supportable. Our product protects the critical infrastructure of large enterprises. It must work.
+* You will also mentor junior engineers, new\-grads, and interns to help them grow as engineers and become productive members of the team.
+* You will have the opportunity to work with the field organization and key customers to shape this novel product.
+
+**Your Toolkit:**
+-----------------
+
+* Bachelor’s in computer science or equivalent degree. Master’s degree a plus
+* 8\+ years building distributed \& scalable software systems.
+* Proficient in at least one higher\-level language such as Go, Python , Java, etc.
+* Experience building large, distributed, and scalable software systems.
+* Familiarity with, and passion for Kubernetes and related technologies.
+* Solid foundation in data structures, algorithms, networking concepts, and debugging skills.
+* Experience with networking and security controls is a plus
+* General TCP/IP networking knowledge
+* Unix/Linux programming environment experience
+
+\#LI\-KD1 \#LI\-ONSITE
+
+**Our Commitment:**
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions drives our success and makes us stronger together. We are dedicated to creating and maintaining a diverse culture and emphasizing inclusion and belonging.
+  
+
+  
+
+This position involves access to software/technology that is subject to U.S. export controls. Any job offer made will be contingent upon the applicant’s capacity to serve in compliance with U.S. export controls.
+
+*All official job offers from our company are extended directly by our recruitment team and will be sent through an official E\-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third\-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.*
+
+*For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.*
+
+
+Compensation Range: $194K \- $233K",,https://www.indeed.com/cmp/Illumio,,,,Decline to state,Decline to state,,,,,,,
+1,in-e1aef34607daef90,indeed,https://www.indeed.com/viewjob?jk=e1aef34607daef90,https://jobs.ashbyhq.com/illumio/76ce84c7-c7ff-44e9-9f8e-78f39c63c9f1?utm_source=Wgj0NDywY4,"Software Engineer, Cloud Security",Illumio,"Sunnyvale, CA, US",2026-03-03,fulltime,direct_data,yearly,141000.0,162000.0,USD,False,,,,,"**Onwards Together!**
+---------------------
+
+
+Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience. Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi\-cloud environments – stopping the spread of attacks before they become disasters.  
+
+  
+
+Recognized as a Leader in the Forrester Wave for Microsegmentation, Illumio enables Zero Trust, strengthening cyber resilience for the infrastructure, systems, and organizations that keep the world running.
+
+**Our Team’s Vision:**
+----------------------
+
+
+Our Engineering team has established a culture based on thought leadership, independence, and responsibility. This powerful dynamic drives us forward as we work to make the digital world a safer place.
+
+
+Those who join us represent the leader in Zero Trust Segmentation and work on a technology stack that ranges from operating systems to distributed applications to UI and visualization. Together, we will continue to build world\-class products—driven by people with different perspectives, backgrounds, and a commitment to innovation in a time when the world faces its greatest cybersecurity threats in history.
+
+**Your Impact:**
+----------------
+
+* You will be developing containerized (micro) services for a distributed multi\-tenant system that process data and real time events and network telemetry from multiple public clouds to provide real time insights, visibility, and security recommendations to customers so they can identify and minimize risk in the cloud.
+* You will design your service, work out all of the details, defend the design/architecture before your peers, and deliver a rock\-solid implementation.
+* You will also mentor junior engineers, new\-grads, and interns to help them grow as engineers and become productive members of the team.
+* You will primarily write code in Go and work with data pipeline using SQL or other types of interfaces. We leverage Kubernetes for service infrastructure platform. We welcome people with backgrounds in other languages and technology stacks along with a desire to learn.
+* Own critical features and subsystems and own the entire software development lifecycle, from clarifying requirements to ensuring their successful deployment and usage by customers.
+* Own operational aspects of the system, being on the front lines and experiencing first\-hand the challenges of operating such a system, will make you understand how to write better more supportable software, like no other experience.
+* Own code quality, as we do early developer testing and functional/integration testing to ensure we build robust and resilient products.
+* Partner with Product Management to review, refine requirement that exceed our customers’ expectations.
+* Develop deep understanding of the fundamental problems our customers need solved through interaction with stakeholders and peers.
+
+**Your Toolkit:**
+-----------------
+
+* Bachelor’s in computer science or equivalent degree. Master’s degree a plus
+* 2\+ years building distributed \& scalable software and systems
+* Passion for software development, willing to constantly learn, keeping up with technological trends, and working in a team setting
+* AWS / Azure / GCP cloud experience:
+
+
+	+ Extensively used one of these platforms at the API/programming level
+	+ Experience with networking and security controls is a plus
+* Our platform is K8s based so experience delivering a containerized serviced is desired
+* Language requirements
+
+
+	+ Experience in Go and SQL
+	+ REST API client experience
+	+ CloudFormation, Terraform, Ansible are nice to have
+	+ General TCP/IP networking knowledge
+	+ Unix/Linux programming environment experience
+
+**Our Commitment:**
+-------------------
+
+
+Illumio believes that an environment of unique backgrounds, experiences, viewpoints, and individual contributions drives our success and makes us stronger together. We are dedicated to creating and maintaining a diverse culture and emphasizing inclusion and belonging. \#LI\-KD1 \#LI\-ONSITE  
+
+  
+
+This position involves access to software/technology that is subject to U.S. export controls. Any job offer made will be contingent upon the applicant’s capacity to serve in compliance with U.S. export controls.
+
+*All official job offers from our company are extended directly by our recruitment team and will be sent through an official E\-Signature document for your review and signature. Please be aware that we do not ask for any personal information in the process of extending offers of employment, such as financial details or social security numbers. Upon acceptance of any offer, we will request such information as part of the onboarding process prior to or on your first day of employment, and only after completing a background check through an authorized third\-party vendor. If you receive any communication asking for personal details outside of these processes, please contact us immediately to verify the authenticity of the request. Your security is important to us, and we are committed to a safe and transparent hiring experience.*
+
+*For roles in San Francisco and Los Angeles: Pursuant to the San Francisco Fair Chance Ordinance and the Los Angeles Fair Chance Initiative for Hiring, Illumio will consider for employment qualified applicants with arrest and conviction records.*
+
+
+Compensation Range: $141K \- $162K",,https://www.indeed.com/cmp/Illumio,,,,Decline to state,Decline to state,,,,,,,
+2,in-e90ad5b3caf5817e,indeed,https://www.indeed.com/viewjob?jk=e90ad5b3caf5817e,https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Circuit-Design-Engineer---New-College-Grad-2026_JR2014331,Circuit Design Engineer - New College Grad 2026,NVIDIA,"Santa Clara, CA, US",2026-03-03,fulltime,direct_data,yearly,116000.0,189750.0,USD,False,,,,,"We are now hiring for a Circuit Design Engineer for Standard Cell and/or ROM. NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. NVIDIA's invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI — the next era of computing — with the GPU acting as the brain of computers, robots, and self\-driving cars that can perceive and understand the world. Today, we are increasingly known as “the AI computing company”. We are looking to grow our company and teams with the best people in the world. We're rapidly growing our research and development for Inference. We specialize in developing GPU\-accelerated Deep Learning software. Researchers around the world are using NVIDIA GPUs to power a revolution in Deep Learning and enabling breakthroughs in numerous areas.
+What you will be doing:* Work on the cutting edge standard cell libraries and/or custom ROM (Read Only Memory) modules in deep submicron technologies.
+* Drive the concepts of the transistor level standard cell circuit design, modeling and performance analysis process.
+* Lead the function/feasibility verification of new ROM designs and the setup of new design flows.
+* Provide creative new insights to support existing tools and flows and develop new simulations to perform design margin evaluations.
+* Collaborate with cross function teams with regards to standard cell design improvement opportunities. We will improve on our quality checks on the libraries.
+
+
+What we need to see:* MS in Electrical or Computer Engineering (or equivalent experience).
+* We are looking for strong background in deep submicron process issues.
+* Deep understanding of the design and verification of standard cell libraries and/or custom ROMs.
+* Hands\-on experience running SPICE simulation, and capability to adapt to new simulation tools.
+* Experience with running EM/IR, aging, noise, margin, and high sigma variation simulations.
+* Hands\-on experience of DRC/LVS debug.
+* Experience of designing flip flops, level shifters, math cells and/or custom ROMs, register files, SRAM.
+* Strong proficiency in scripting language, such as, Perl, Tcl, Make, and automation methods/algorithms a certain plus.
+* Excellent teamwork, communication and analytical skills.
+
+
+Your base salary will be determined based on your location, experience, and the pay of employees in similar positions. The base salary range is 116,000 USD \- 189,750 USD.
+You will also be eligible for equity and benefits.
+Applications for this job will be accepted at least until March 8, 2026\.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering a diverse work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",,https://www.indeed.com/cmp/Nvidia,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/9cda2ebf26905efa812e1a5315c7a53d,http://www.nvidia.com,"Santa Clara, CA","10,000+",$5B to $10B (USD),Bringing superhuman capabilities to some of the world's toughest problems.,,,,,,
+3,in-fa063f9b1ca41c8e,indeed,https://www.indeed.com/viewjob?jk=fa063f9b1ca41c8e,https://mydpr.wd5.myworkdayjobs.com/en-US/11212017/job/San-Francisco-CA/Project-Engineer--Concrete_JR-14346,Project Engineer- Concrete,DPR Construction,"San Francisco, CA, US",2026-03-03,fulltime,direct_data,yearly,80000.0,95000.0,USD,False,,,,,"Job Description
+DPR Construction is seeking a self\-perform project engineer\- concrete with at least 1 year of commercial construction experience for our self\-perform work group.
+Project engineering will be on commercial projects within our core markets: healthcare, advanced technology, higher education, life sciences, and commercial, specifically for our self\-perform services. The project engineer will work closely with all members of the project team and the self\-perform work group, and will be responsible for the following:* Working knowledge of contract with owner.
+* Working knowledge of subcontracts with tiered trade contractors and material vendors.
+* Prepare work scopes packages.
+* Organize \& maintain cost structure.
+* Prepare, monitor and update scope(s) schedule.
+* Help maintain weekly work plans and implementation of lean construction methods.
+* Document schedule impacts to project.
+* Identify changes in the project.
+* Distribute change documents to all field personnel.
+* Prepare estimates of DPR’s change order work.
+* Assemble, submit, and complete accurate change request in accordance with owner contact requirements.
+* Expedite approval of change orders.
+* Attend and document minutes at owner/architect meeting, subcontractor meeting, staff meeting and other meetings; follow through on action items.
+* Attend and participate in bi\-weekly self\-perform team meeting, providing critical updates around project parameters.
+* Participate in and apply DPR’s environmental health and safety plan to constantly maintain injury\-free environments.
+* Assist foremen and field crews in the implementation of DPR policies and the execution of the project.
+* Assist and organize the duties of the field staff. Provide direction, prioritization, performance feedback and coordination to ensure all job duties and project requirements are fulfilled.
+* Complete 3 safety jobsite audits weekly.
+* Financial Reports – Assist Project manager in:
+	+ Updating pertinent project information relating to labor, productivity, and cash flow.
+	+ Keep all cost, commitment and projection information current in the company job costing system.
+	+ Preparing monthly progress reports by incorporating all new subcontract change amounts, material purchases costs to date and change orders.
+	+ Preparing monthly fee and cost status reports.
+	+ Prepare owner billing by assembling DPR costs, receiving and reviewing subcontractor/material invoices and organizing the documents in accordance with the owner’s requirements.
+* Prepare and monitor labor cost reports and job records including:
+	+ Daily site walks and safety reporting.
+	+ Evaluation of construction activities.
+	+ Prepare and monitor equipment and material coding logs.
+	+ Monitor safety inspection and accident logs and reports.
+	+ Record official notices: warranties/guarantees.
+	+ Maintain request for information log.
+	+ Distribute new drawings, changes, approved submittals, RFI responses and other project information to all affected parties.
+* Act as purchasing agent under lead foremen’s and project manager’s direction.
+* Assist with scheduling and expediting material, equipment purchases and delivery.
+* Identify and expedite long lead items.
+* Schedule and expedite submittals of shop drawings, samples, and supplier data for timely approval.
+* Schedule tiered subcontractor work and ensure subs are ready on schedule.
+* Manage the shop drawings packages such as concrete forms and wall frame detailing.
+* Participate and aide in job layout. Verify elevations and dimensions, providing adequate information for field crew completeness.
+* Review all vendor shop drawings, product data, samples, manuals, etc. for all compliance with contact documents and coordination with all other items of work.
+* Seek and study problems, conflicts, incomplete or ambiguous design information and any other questions/issues presented by subs, vendors, designers, DPR crews and staff or others. Resolve all promptly including, when necessary, interfacing with designers, engineers or the owner. Document solutions using RFI. Distribute to all affected parties.
+
+
+Qualifications
+We are looking for a flexible, detail\-oriented team player with the ability to manage multiple tasks, produce quality work, and consistently meet deadlines. The successful candidate will possess:* Excellent listening skills and strong communication skills.
+* Ability to identify and resolve complex issues.
+* Effective participation in team environment.
+* Proficient computer skills in Microsoft Office Suite, project management software (CMiC or similar), and (not necessary but preferred) On Screen Take Off and Quick Bid.
+* 1\+ years of experience as a project engineer, preferably within DPR’s core market projects.
+* Bachelor’s degree in construction management, engineering or related field.
+* A strong work ethic and a “can\-do” attitude.
+* This position is salaried.
+
+
+Anticipated starting pay range:
+$80,000\.00\- $95,000\.00*Nothing is more important than your health and wellness. DPR offers a variety of medical, dental, vision and wellness benefits to keep you healthy. Read more about eligibility and available benefits programs**for* skilled craft and labor or experienced professionals and recent graduates.
+DPR Construction is a forward\-thinking, self\-performing general contractor specializing in technically complex and sustainable projects for the advanced technology, life sciences, healthcare, higher education and commercial markets. Founded in 1990, DPR is a great story of entrepreneurial success as a private, employee\-owned company that has grown into a multi\-billion\-dollar family of companies with offices around the world.
+Working at DPR, you'll have the chance to try new things, explore unique paths and shape your future. Here, we build opportunity together—by harnessing our talents, enabling curiosity and pursuing our collective ambition to make the best ideas happen. We are proud to be recognized as a great place to work by our talented teammates and leading news organizations like U.S. News and World Report, Forbes, Fast Company and Newsweek.
+Explore our open opportunities at www.dpr.com/careers.",,https://www.indeed.com/cmp/Dpr-Construction,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/7231807eda0b54bbb08b7d302068a0c2,http://www.dpr.com,"Redwood City, CA","10,000+",$5B to $10B (USD),"DPR Construction is a forward-thinking, self-performing general contractor specializing in technically complex and sustainable projects.",,,,,,
+4,in-74dd9abe87beb1f3,indeed,https://www.indeed.com/viewjob?jk=74dd9abe87beb1f3,https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Staff-Applications-Engineer_R261071,Staff Applications Engineer,Analog Devices,"San Jose, CA, US",2026-03-03,fulltime,direct_data,yearly,150978.0,218624.0,USD,False,,,,,"About Analog Devices
+Analog Devices, Inc. (NASDAQ: ADI ) is a global semiconductor leader that bridges the physical and digital worlds to enable breakthroughs at the Intelligent Edge. ADI combines analog, digital, and software technologies into solutions that help drive advancements in digitized factories, mobility, and digital healthcare, combat climate change, and reliably connect humans and the world. With revenue of more than $9 billion in FY24 and approximately 24,000 people globally, ADI ensures today's innovators stay Ahead of What's Possible™. Learn more at www.analog.com and on LinkedIn and Twitter (X).  
+
+Staff Applications Engineer
+Analog Devices is committed to investing in our people and their growth. One way we can do this is by establishing a cutting\-edge Entry Level Hiring program. This program features high impact professional development, opportunities to drive meaningful projects that are directly tied to business goals, and unique executive exposure. Our duty is to develop the next generation of talent in our communities and provide them with a pathway to apply their academic skills in the real\-world. At ADI, our early career hires will learn from the brightest minds who are dedicated to their growth, development, and success. From an industry perspective, incoming new career hires are surrounded by employees that represent the best of the best minds in their respective fields.
+Apply now for the opportunity to grow your career and help innovate ahead of what’s possible!
+The Datacenter and Energy (DCE) team is seeking a motivated, experienced applications engineer to provide support to our power controllers (PWC) team located at ADI’s San Jose campus. The ideal candidate will support development of our Big Bet datacenter digital power controllers, multi\-channel step\-down core power supply IC’s, design and test evaluation board circuits, and provide customer support for end use applications. There is an opportunity to work on GUI interfaces, emulation platforms, and develop customer demonstrations.
+Responsibilities include, but not limited to:* Develop deep DC\-DC power conversion experience.
+* Collaborate with IC design team and validation team on applications and test development.
+* PMbus and other serial communication protocols
+* Design and test evaluation boards for customer use
+* Work with Field Application Engineers to solve customer challenges
+* Write technical articles for internal and industry publications
+* Synthesis of formulas and models for circuit behavior
+* Assume leadership and mentoring role within team
+* Supervise and direct lab activities of recent graduate engineers
+
+
+Minimum qualifications* Masters or Ph.D. in Electrical Engineering (or equivalent experience)
+* Ability to boost team analytical skills
+* Good communication and technical presentation skills
+* Strong organization, team leadership, and work ethic
+* Strong background in DC/DC converters
+
+
+Preferred qualifications* LTSpice simulation experience
+* Soldering/board level debugging skills
+* Experience using electronic lab test equipment
+* Deep understanding of linear control system theory
+* Modeling of switch\-mode power conversion and dynamics
+* GUI interface of digital systems
+
+*Analog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion, age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy, parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other legally protected group.**For positions requiring access to technical data, Analog Devices, Inc. may have to obtain export licensing approval from the U.S. Department of Commerce \- Bureau of Industry and Security and/or the U.S. Department of State \- Directorate of Defense Trade Controls. As such, applicants for this position – except US Citizens, US Permanent Residents, and protected individuals as defined by 8 U.S.C. 1324b(a)(3\) – may have to go through an export licensing review process.**Analog Devices is an equal opportunity employer. We foster a culture where everyone has an opportunity to succeed regardless of their race, color, religion, age, ancestry, national origin, social or ethnic origin, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy, parental status, disability, medical condition, genetic information, military or veteran status, union membership, and political affiliation, or any other legally protected group.**EEO is the Law:* *Notice of Applicant Rights Under the Law**.*
+Job Req Type: Experienced  
+
+
+Required Travel: Yes, 10% of the time  
+
+
+Shift Type: 1st Shift/Days
+The expected wage range for a new hire into this position is $150,978 to $218,624\.* Actual wage offered may vary depending on work location, experience, education, training, external market data, internal pay equity, or other bona fide factors.
+* This position qualifies for a discretionary performance\-based bonus which is based on personal and company factors.
+* This position includes medical, vision and dental coverage, 401k, paid vacation, holidays, and sick time, and other benefits.",,https://www.indeed.com/cmp/Analog-Devices,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3b3603ff1ad22757aaea406c001a6798,http://www.analog.com,"Wilmington, MA","10,000+",more than $10B (USD),"For decades, Analog Devices has built bridges between the physical and the digital.",,,,,,
+5,in-939947a00dd7e67b,indeed,https://www.indeed.com/viewjob?jk=939947a00dd7e67b,https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--University-Grad-_JR-202604577,Software Engineer AV HIL Platform and Services (University Grad),General Motors (GM),"Sunnyvale, CA, US",2026-03-02,fulltime,direct_data,yearly,119250.0,150850.0,USD,False,,,,,"**Job Description**
+
+**About the Team**  
+
+The HIL Platform and Services team in GM’s Autonomous Vehicle (AV) Organization is responsible for d eveloping and scaling high\-fidelity , reliable Hardware\-in\-the\-Loop (HIL) validation platforms that test AV software before it’s deployed to vehicles. Our platforms ensure enterprise usability, end\-user functionality, and high\-quality, use\-case\-driven signals for AV performance validation and AV system reliability.
+
+
+We build and operate the systems that let AV teams validate perception , planning, control, and AI models against real hardware interfaces and complex scenarios, long before they reach the road.
+
+
+**About the Role**  
+
+As a Software Engineer on the HIL Platform and Services team, you will be at the intersection of AV software and AI models and the hardware systems that enable vehicle autonomy. You will help shape what it takes to run, deploy, and test software on the next generation of GM AVs. Yo u will work closely with teams across the AV organization – including Embodied AI, Model Deployment, Middleware, OS, Sensor Applications, and Vehicle Integration – to build the software and tooling that make large\-scale HIL validation possible.
+
+
+This is an early\-career / new graduate role designed for candidates who have recently or will be completing their degree by June 2026\. You will be paired with experienced engineers to help you ramp up on AV Software, the Software HIL platform and services concepts , and our internal HIL platforms t hemselves .
+
+
+**What** **You’ll** **Be Doing (Responsibilities)**
+
+* Develop software to increase the capabilities, fidelity, observability, and scale of our HIL platform and integration services.
+* Build and extend services and tools that make it easy for AV teams to configure, run, and debug tests on HIL benches.
+* Deliver reliable software through clear requirements generation, continuous integration, automated testing, issue tracking, and code reviews.
+* Collaborate with colleagues across multiple AV teams to understand their validation needs and translate them into platform features.
+* Deliver complex projects through incremental development, iterating quickly while maintaining quality and reliability.
+**Basic Qualifications (Required)**
+
+* Currently has, or is in the process of obtaining a Bachelor or Master's degree in Computer Science or relevant technical field.
+* Degree must be completed prior to joining GM
+* Strong systems fundamentals (for example, data structures, algorithms, operating systems, or computer architecture) and solid coding abilities in Python and/or C\+\+, demonstrated through coursework, internships, or substantial projects.
+* Understanding of how to design high\-performance software components (for example, from systems, OS, networks, or performance\-sensitive projects).
+* Experience developing in a Linux environment (class projects, labs, research, or internships all qualify).
+* Ability to work effectively in a collaborative, cross\-functional team, with clear written and verbal communication.
+**Preferred Qualifications (Nice to Have)**
+
+* Experience optimizing or evaluating complex software systems on dedicated hardware (for example, GPUs, embedded boards, FPGAs, or custom test rigs).
+* Exposure to ROS architectures ( r obotics projects, labs, or internships).
+* Experience with low\-latency or real\-time systems (for example, control loops, real\-time simulations, or latency\-sensitive services).
+* Prior exposure to the autonomous driving, robotics, or real\-time simulation domains (internships, research, or substantial personal projects).
+* Experience with SQL
+* Familiarity with a large build system such as Bazel, CMake , or similar for multi\-language, multi\-target projects.
+
+**Location:**
+
+* Sunnyvale, CA
+* This role is categorized as hybrid . This means the selected candidate is expected to report to a specific location at least 3 times a week.
+* This job may be eligible for relocation benefits
+
+**Compensation:** T he compensation information is a good faith estimate only. It is based on what a successful applicant might be paid in accordance with applicable state laws. The compensation may not be representative for positions located outside of New York, Colorado, California, or Washington .
+
+
+* The salary range for this role **:** is $119,250 to $150,850\. The actual base salary a successful candidate will be offered within this range will vary based on factors relevant to the position.
+* Bonus Potential: An incentive pay program offers payouts based on company performance, job level, and individual performance.
+
+**What you’ll get from us (Benefits):**
+
+* Paid US GM Holidays
+* GM Family First Vehicle Discount Program
+* Result\-based potential for growth within GM
+* Variety of health and wellbeing benefit programs and more
+\&\#xa;\&\#xa;\&\#xa;\&\#xa;
+**About GM**
+
+Our vision is a world with Zero Crashes, Zero Emissions and Zero Congestion and we embrace the responsibility to lead the change that will make our world better, safer and more equitable for all.
+
+
+**Why Join Us**
+
+We believe we all must make a choice every day – individually and collectively – to drive meaningful change through our words, our deeds and our culture. Every day, we want every employee to feel they belong to one General Motors team.
+
+
+**Benefits Overview**
+
+From day one, we're looking out for your well\-being–at work and at home–so you can focus on realizing your ambitions. Learn how GM supports a rewarding career that rewards you personally by visiting **Total Rewards resources** .
+
+
+**Non\-Discrimination and Equal Employment Opportunities (U.S.)**
+
+General Motors is committed to being a workplace that is not only free of unlawful discrimination, but one that genuinely fosters inclusion and belonging. We strongly believe that providing an inclusive workplace creates an environment in which our employees can thrive and develop better products for our customers.
+
+
+All employment decisions are made on a non\-discriminatory basis without regard to sex, race, color, national origin, citizenship status, religion, age, disability, pregnancy or maternity status, sexual orientation, gender identity, status as a veteran or protected veteran, or any other similarly protected status in accordance with federal, state and local laws.
+
+
+We encourage interested candidates to review the key responsibilities and qualifications for each role and apply for any positions that match their skills and capabilities. Applicants in the recruitment process may be required, where applicable, to successfully complete a role\-related assessment(s) and/or a pre\-employment screening prior to beginning employment. To learn more, visit **How we Hire** .
+
+
+**Accommodations**
+
+General Motors offers opportunities to all job seekers including individuals with disabilities. If you need a reasonable accommodation to assist with your job search or application for employment, **email** us or call us at 1\-800\-865\-7580\. In your email, please include a description of the specific accommodation you are requesting as well as the job title and requisition number of the position for which you are applying.",,https://www.indeed.com/cmp/General-Motors-(gm)-1,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/43aab281669429da74130b1a3a309219,http://www.gm.com,"Detroit, MI","10,000+",more than $10B (USD),"We see a future with Zero Crashes, Zero Emissions, Zero Congestion.",,,,,,
+6,in-7d4746d53d1e6656,indeed,https://www.indeed.com/viewjob?jk=7d4746d53d1e6656,https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Compiler-Engineer--Backend-GPU---New-College-Grad-2026_JR2014049,"Compiler Engineer, Backend GPU - New College Grad 2026",NVIDIA,"Santa Clara, CA, US",2026-03-02,fulltime,direct_data,yearly,124000.0,241500.0,USD,False,,,,,"NVIDIA's invention of the GPU 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI — the next era of computing — with the GPU acting as the brain of computers, robots, and self\-driving cars that can perceive and understand the world. Today, we are increasingly known as “the AI computing company”.
+We are searching for a Senior Backend Compiler Engineer with experience in LLVM code generation for an exciting and fun role in our GPU Software organization. Our Compiler team is responsible for constructing and emitting the highest performance GPU machine instructions for Graphics (OpenGL, Vulkan, DX) and Compute (CUDA, PTX, OpenCL, Fortran, C\+\+). This team is comprised of worldwide leading compiler engineering experts who provide leading edge performance and capabilities for NVIDIA's current and future complex parallel SIMT architectures.
+What you will be doing:* Guide the design and implementation of a new LLVM based backend JIT compiler targeting NVIDIA GPUs
+* Design and develop new compiler passes and optimizations required to meet the high performance and low compilation time requirements of the compiler
+* Work with global compiler, hardware and application teams to oversee improvements and problem resolutions
+* Apply and adapt the latest compiler technologies to produce premier, robust, supportable compiler and tools
+* Get a chance to influence and work on new GPU architectures
+
+
+What we need to see:* M.S or Ph.D in Computer Science/Engineering or similar field or equivalent experience
+* Compiler development experience including in LLVM with a focus in code generation
+* Knowledge in LLVM code generation including instruction scheduling, software pipelining, register allocation, GlobalISel, TableGen, LLVM IR, and Machine IR (MIR)
+* Proficient in compiler design and in performance analysis tools
+* Excellent hands\-on C\+\+ programming skills applied to industry standard C\+\+ compilers and development frameworks
+* Strong background in software engineering principles with a focus on crafting robust and maintainable solutions to challenging problems
+* Good communication and documentation skills and self\-motivated
+
+
+Ways to stand out from the crowd:* Experience developing compiler optimizations and code generation for GPUs
+* Experience in developing CUDA, DirectX, OpenGL/Vulkan applications
+* You should have strong interpersonal skills and be capable of leading and influencing others in the department
+
+
+With competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers. We have some of the most forward\-thinking and hardworking people in the world working for us and, due to unprecedented growth, our exclusive engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you.
+Your base salary will be determined based on your location, experience, and the pay of employees in similar positions. The base salary range is 124,000 USD \- 195,500 USD for Level 2, and 152,000 USD \- 241,500 USD for Level 3\.
+You will also be eligible for equity and benefits.
+Applications for this job will be accepted at least until March 7, 2026\.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering a diverse work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.",,https://www.indeed.com/cmp/Nvidia,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/9cda2ebf26905efa812e1a5315c7a53d,http://www.nvidia.com,"Santa Clara, CA","10,000+",$5B to $10B (USD),Bringing superhuman capabilities to some of the world's toughest problems.,,,,,,
+7,in-ceeca8dca7930d25,indeed,https://www.indeed.com/viewjob?jk=ceeca8dca7930d25,https://careers.micron.com/careers/job/40484554,Intern - Design Engineer,Micron Technology,"San Jose, CA, US",2026-03-02,"fulltime, internship",direct_data,hourly,46.0,55.0,USD,False,,,,_na@micron.com,"**Our vision is to transform how the world uses information to enrich life for** ***all*****.**
+
+Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever.
+
+
+Micron is not just a place to work; it's a place to grow, innovate, and compose a lasting impact. At Micron, we deeply believe in the power of collaboration and inclusion. Our team members compete on a global scale, delivering flawless results through determination and a shared vision for excellence. Be part of our journey and help us continue to lead the way in semiconductor technology.
+
+
+Are you ready to begin a transformative journey? At Micron, we offer an outstanding opportunity to join a dedicated team as an Intern – AI/ML Engineer. This role goes beyond joining a company; you will immerse yourself in a world\-class environment where your work can develop the future of NAND Flash build.
+
+
+If you are prepared to embrace this exciting challenge and help drive Micron’s success, we want to hear from you. Apply today and join our ambitious team, where your skills and ideas will be appreciated and encouraged.
+
+**Responsibilities:**
+---------------------
+
+* Apply machine learning and AI\-based automation techniques to solve complex problems in NAND Flash development.
+* Develop intelligent tools and models to improve efficiency and reduce turnaround times for initial projections, such as die size and power bussing.
+* Collaborate with the project team at the intersection of AI/ML, silicon development, and pathfinding for new design projects.
+* Augment and accelerate existing build flows using foundational knowledge of design and chip architectures.
+* Take part in brainstorming sessions and offer ideas for innovative solutions.
+
+**Minimum Qualifications:**
+---------------------------
+
+* Currently pusuring a Bachelor’s or Master’s Degree in Computer Engineering, Electrical Engineering, Computer Science, or related field.
+* Cannot graduate before September 2026\.
+* Background or coursework in Machine Learning, AI, Data Science, or Systems.
+* Prior experience or academic projects involving hardware‑software interaction or AI applied to systems.
+
+**Preferred Qualifications:**
+-----------------------------
+
+* Proven knowledge of machine learning algorithms and data\-driven techniques.
+* Strong understanding of AI/ML applications in real\-world silicon development.
+* Basic knowledge of building and chip architectures.
+* Excellent problem\-solving skills and the ability to work collaboratively in a team environment.
+* A proactive and ambitious approach, eager to take on challenges and contribute to groundbreaking projects.
+
+
+The US base salary range that Micron Technology estimates it could pay for this full\-time position is:
+
+
+$46\.51 \- $55\.82 an hour
+Additional compensation may include benefits, bonuses and equity.  
+
+Our salary ranges are determined by role, level, and location. The range displayed on each job posting reflects the minimum and maximum target base pay for new hire salaries of the position across all US locations. Within the range, individual pay is determined by work location and additional job\-related factors, including knowledge, skills, experience, tenure and relevant education or training. The pay scale is subject to change depending on business needs. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.  
+
+  
+
+Please note that the compensation details listed in US role postings reflect the base salary only, and do not include bonus, equity, or benefits.
+
+
+As a world leader in the semiconductor industry, Micron is dedicated to your personal wellbeing and professional growth. Micron benefits are designed to help you stay well, provide peace of mind and help you prepare for the future. We offer a choice of medical, dental and vision plans in all locations enabling team members to select the plans that best meet their family healthcare needs and budget. Micron also provides benefit programs that help protect your income if you are unable to work due to illness or injury, and paid family leave. Additionally, Micron benefits include a robust paid time\-off program and paid holidays. For additional information regarding the Benefit programs available, please see the Benefits Guide posted on micron.com/careers/benefits.
+
+
+Micron is proud to be an equal opportunity workplace and is an affirmative action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, citizenship status, disability, protected veteran status, gender identity or any other factor protected by applicable federal, state, or local laws.
+
+  
+
+To learn more about Micron, please visit micron.com/careers
+
+
+US Sites Only: To request assistance with the application process and/or for reasonable accommodations, please contact Micron’s People Organization at hrsupport\_na@micron.com or 1\-800\-336\-8918 (select option \#3\)
+
+
+Micron Prohibits the use of child labor and complies with all applicable laws, rules, regulations, and other international and industry labor standards.
+
+
+Micron does not charge candidates any recruitment fees or unlawfully collect any other payment from candidates as consideration for their employment with Micron.
+
+
+AI alert**:** Candidates are encouraged to use AI tools to enhance their resume and/or application materials. However, all information provided must be accurate and reflect the candidate's true skills and experiences. Misuse of AI to fabricate or misrepresent qualifications will result in immediate disqualification.
+
+
+Fraud alert: Micron advises job seekers to be cautious of unsolicited job offers and to verify the authenticity of any communication claiming to be from Micron by checking the official Micron careers website in the About Micron Technology, Inc.
+
+
+  
+Micron Foundation
+  
+
+Strong communities and education are vital to the success of both society and innovative companies. Every Micron site understands the complex needs of their local community. Whether it’s through strategic giving, sponsorships or deploying team member volunteers, we are making a difference.  
+
+Sustainability  
+
+Micron is committed to sustainable practices and supporting our global community. We are building and maintaining sustainable operations, products, and communities while focusing on opportunities and risks that are most important to our business success and stakeholders.",,"https://www.indeed.com/cmp/Micron-Technology,-Inc.",https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/867b4968106f790c3430e1308e93c4c7,https://www.micron.com/,"Boise, ID","10,000+",more than $10B (USD),"Micron designs, develops and manufactures industry-leading memory and storage products.",,,,,,
+8,in-22bd8e0365bb7a07,indeed,https://www.indeed.com/viewjob?jk=22bd8e0365bb7a07,https://www.careersingovernment.com/job/852203/public-works-engineering-and-resource-protection-intern-ii/,Public Works Engineering and Resource Protection - Intern II,County of San Mateo,"San Mateo, CA, US",2026-03-02,internship,,,,,,False,,,,,"**Public Works Engineering and Resource Protection \- Intern II**
+=================================================================
+
+County of San Mateo, CA
+County of San Mateo, California United States
+Posted: Mar 03, 2026
+Variable Shift
+
+
+Engineering
+
+
+Internship
+
+
+Public Works
+
+
+  
+Description   
+
+  
+
+The County of San Mateo Department of Public Works is looking for up to 2 summer interns to perform a variety of administrative and technical functions in the Engineering and Resource Protection Division; one position is available in the Engineering and Construction Section of the division, and one position is available in the Utilities and Watershed Protection Section.  
+
+  
+
+Interns will gain on\-the\-job experience under the guidance of experienced professional engineers, Public Works Technicians, and surveyors while participating in various activities in the assigned discipline.  
+
+  
+
+College students in Associate, Undergraduate, and Graduate Degree programs studying the following are encouraged to apply:  
+
+* Engineering (Civil, Environmental, Geotechnical, Structural, Transportation, and Water Resources Engineering)
+* Construction Management
+* Land Surveying
+* Conservation and biological sciences
+* Environmental Studies
+* Geographical Information Systems (GIS) Technology
+* Computer Science as related to Website Design
+
+  
+
+ Examples Of Duties   
+
+* Scan, review, and file documents.
+* Prepare letters, forms, spreadsheets, and database.
+* Evaluate Division web pages and make recommendations for improvements.
+* Aid in design tasks under supervision, such as drafting plans, specifications, utility letters, and creating models.
+* Assist with field inspections to assess construction progress and current site conditions.
+* Assist with biological surveys (e.g., wildlife, nesting birds, plants).
+* Collect, enter, and analyze project\-related data.
+* Prepare reports, flyers, and presentations summarizing findings and observations.
+* Support environmental permitting and stormwater compliance by gathering documentation and coordinating with regulatory agencies.
+* Assist with inspections during the construction phase by reviewing plans and responding to Requests for Information (RFI), preparing Contract Change Orders (CCO) and construction related correspondences.
+* Maintain organized records of project documents and correspondence.
+* Conduct research on industry best practices and emerging technologies.
+* Collaborate with project team members to ensure alignment with project goals.
+* Attend training sessions and workshops for professional development.
+* Ensure compliance with safety regulations and protocols at all times.
+* Perform other duties as assigned.
+
+  
+
+ Qualifications   
+
+  
+
+**To apply, the following criteria must be met:**  
+
+  
+
+**Education**: At the time of submitting application, you must be enrolled in an accredited university or a community college.   
+
+  
+
+Must be eligible to work in the United States  
+
+* Must be 18 years of age or older
+* Must possess a high school diploma or educational equivalent
+* Must successfully pass a thorough background investigation prior to employment
+* Must be returning to your associate, undergraduate or graduate program or entering/continuing a graduate program in Fall, 2025
+* Students enrolled in second\-to\-last or last semester and will soon graduate are also encouraged to apply.
+* Ability to drive a motor vehicle and required to have a Class C: For personal vehicles, SUVs, and small trucks.
+
+  
+
+**Ideal Candidates will possess:**  
+
+* Strong technical skills in engineering principles and relevant software.
+* Interest and/or experience in natural resource and watershed protection (e.g., biological monitoring, stormwater pollution prevention, environmental permitting).
+* Basic knowledge about construction Best Management Practices and erosion control principles.
+* Training in GIS and/or website design.
+* Excellent problem\-solving abilities and critical thinking.
+* Clear and effective communication, both verbal and written.
+* Capacity to work collaboratively in a team environment.
+* Strong organizational skills and ability to manage multiple tasks.
+* Attention to detail and commitment to quality standards.
+* Proactive attitude towards learning and seeking out new challenges.
+* Professionalism, reliability, and ethical conduct.
+* Adaptability to changing project requirements and environments.
+* Genuine passion for civil engineering and making a positive impact.
+
+  
+
+**Work Schedule**: Work in an onsite environment, and you may be expected to work onsite in the office up to 5 days per week. In\-office workdays are determined by the nature of the work and are scheduled by your supervisor.   
+
+  
+
+**Verification:** All work experience, education, training and other information substantiating how you meet the minimum qualifications must be included on your application by the filing deadline. Information submitted after the filing deadline will not be considered in determining whether you meet the minimum qualifications.  
+
+  
+
+Application/Examination   
+
+  
+
+**Selection Procedures:** After application submission, candidates deemed qualified must complete all subsequent steps to advance in this selection process, which includes the following:  
+
+  
+
+The selection process will include an evaluation of applications in relation to minimum requirements. Depending on the number of applicants, the department may establish and implement additional screening mechanisms to comparatively evaluate the qualifications of candidates. If this becomes necessary, only those applicants whose qualifications most closely meet the needs of the department will move forward in the recruitment process. **You must attach the following:**  
+
+* Proof of your community college, undergraduate or graduate school education (Master's or PhD program). This can be official or unofficial transcript, diploma, class schedule, or other document that shows your current enrollment or student status with your school.
+* Cover letter (one page PDF only) briefly addressing your interest in Engineering, Construction Management, Utilities and Watershed Protection, GIS and website design as related to public works, and Land Surveying, and your career goals.
+* Applications without these attachments will be considered incomplete and may not move forward in the hiring process.
+
+  
+
+  
+
+**NOTE:** Extra\-help assignments are at\-will and the employee is paid on an hourly basis. Some extra\-help positions are eligible for benefits under the Affordable Care Act. Extra\-help workers are not guaranteed permanent status at the end of the extra\-help assignment.\[DH1]
+  
+### **County of San Mateo Human Resources Department**
+
+
+  
+
+
+
+San Mateo County government protects and enhances the health, safety, welfare, and natural resources of the community, and provides quality services that benefit and enrich the lives of the people of this community.  
+
+  
+
+We are committed to:
+
+
+* The highest standards of public service
+* A common vision of responsiveness
+* The highest standards of ethical conduct
+* Treating people with respect and dignity
+
+
+San Mateo County is located in the scenic San Francisco Bay Area. The County’s diverse population has approximately 750,000 residents, growing to over one million in daytime population. San Mateo County provides the benefits of a temperate climate and clean air, with abundant ocean sports and recreational activities. Rural open space areas, as well as metropolitan San Francisco, are within easy reach. San Mateo County government has a budget of $2\.4 billion, with a workforce of over 5,400 employees in 22 departments and agencies.
+
+
+**San Mateo is an Equal Opportunity Employer**",Government,https://www.indeed.com/cmp/County-of-SAN-Mateo-6,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/7479386831315cefb8f9a5dd0939221e,https://www.smcgov.org/,"Redwood City, CA","5,001 to 10,000",$5M to $25M (USD),Work With Purpose.,,,,,,
+9,in-c77829bdc6410631,indeed,https://www.indeed.com/viewjob?jk=c77829bdc6410631,https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--High-Performance-Databases---New-College-Grad-2026_JR2014129,"Developer Technology Engineer, High-Performance Databases – New College Grad 2026",NVIDIA,"Santa Clara, CA, US",2026-03-02,fulltime,direct_data,yearly,124000.0,241500.0,USD,False,,,,,"Our work at NVIDIA is dedicated towards a computing model focused on visual and AI computing. For two decades, NVIDIA has pioneered visual computing, the art and science of computer graphics, with our invention of the GPU. The GPU has also shown to be spectacularly effective at solving some of the most complex problems in computer science. Today, NVIDIA’s GPU simulates human intelligence, running deep learning algorithms and acting as the brain of computers, robots and self\-driving cars that can perceive and understand the world. We are looking to grow our company and teams with the smartest people in the world and there has never been a more exciting time to join our team!
+NVIDIA is currently seeking a Developer Technology Engineer for High\-Performance Databases! Would you enjoy researching new algorithms and memory management techniques to accelerate databases on modern computer architectures? Do you like investigating hardware and system bottlenecks, and optimizing performance of data intensive applications? Are you excited about the opportunity to work on the top tier edge of technology with both visibility and impact to the success of a leader like NVIDIA? If so, the Developer Technology Team invites you to consider this opportunity.
+What you will be doing:* In this role, you will research and develop techniques to GPU\-accelerate high performance database, ETL and data analytics applications.
+* Work directly with other technical experts in their fields (industry and academia) to perform in\-depth analysis and optimization of complex data intensive workloads to ensure the best possible performance of current GPU architectures.
+* Influence the design of next\-generation hardware architectures, software, and programming models in collaboration with research, hardware, system software, libraries, and tools teams at NVIDIA
+
+
+What we need to see:* Pursuing or recently completed Masters or PhD in Computer Science, Computer Engineering, or related computationally focused science degree or equivalent experience.
+* Programming fluency in C/C\+\+ with a deep understanding of algorithms and software design.
+* Hands\-on experience with low\-level parallel programming, e.g. CUDA (preferred), OpenACC, OpenMP, MPI, pthreads, TBB, etc.
+* In\-depth expertise with CPU/GPU architecture fundamentals, especially memory subsystem.
+* Domain expertise in high performance databases, ETL, data analytics and/or vector database.
+* Good communication and organization skills, with a logical approach to problem solving, and prioritization skills.
+
+
+Ways to stand out from the crowd:* Experience optimizing/implementing database operators or query planner, especially for parallel or distributed frameworks (e.g. production database or Spark).
+* Experience optimizing vector database index build and/or search.
+* Experience profiling and optimizing CUDA kernels.
+* Background with compression, storage systems, networking, and distributed computer architectures.
+
+
+Data Analytics is one of the rapidly growing fields in GPU accelerated computing. Data preprocessing and data engineering are traditionally CPU based and are becoming the bottleneck for Machine Learning (ML) and Deep Learning (DL) applications, as performance of the frameworks and core ML/DL libraries has been highly optimized leveraging GPUs. Many of today’s applications have complex data analytics pipelines that can benefit from optimizations in memory management, compression, parallel algorithms like sort, search, join, aggregation, groupby, scaling up to multi GPU systems, and scaling out to many nodes. Take a look at some of the open\-source projects that our Devtech team have worked on: NVIDIA nvcomp, NVIDIA Distributed join, NVIDIA cuCollections .
+NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward\-thinking and dedicated people in the world working for us. If you're creative and autonomous, we want to hear from you.
+Your base salary will be determined based on your location, experience, and the pay of employees in similar positions. The base salary range is 124,000 USD \- 195,500 USD for Level 2, and 152,000 USD \- 241,500 USD for Level 3\.
+You will also be eligible for equity and benefits.
+Applications for this job will be accepted at least until March 6, 2026\.
+This posting is for an existing vacancy.
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering a diverse work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+\#deeplearning",,https://www.indeed.com/cmp/Nvidia,https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/9cda2ebf26905efa812e1a5315c7a53d,http://www.nvidia.com,"Santa Clara, CA","10,000+",$5B to $10B (USD),Bringing superhuman capabilities to some of the world's toughest problems.,,,,,,
+10,li-4380733591,linkedin,https://www.linkedin.com/jobs/view/4380733591,,"Compiler Engineer, Backend GPU - New College Grad 2026",NVIDIA,"Santa Clara, CA",2026-03-04,,,,,,,False,,,,,,,https://www.linkedin.com/company/nvidia,,,,,,,,,,,,
+11,li-4333169684,linkedin,https://www.linkedin.com/jobs/view/4333169684,,Builder - Software Engineer (New Grad),Reevo,"Santa Clara, CA",2026-03-03,,,,,,,False,,,,,,,https://www.linkedin.com/company/reevo-ai,,,,,,,,,,,,
+12,li-4380380329,linkedin,https://www.linkedin.com/jobs/view/4380380329,,Full Stack Engineer (New Grad),Monarch Recruiters,,2026-03-03,,,,,,,False,,,,,,,https://www.linkedin.com/company/monarchrecruiters,,,,,,,,,,,,
+13,li-4380122269,linkedin,https://www.linkedin.com/jobs/view/4380122269,,"Developer Technology Engineer, AI - New College Grad 2026",NVIDIA,"Santa Clara, CA",2026-03-03,,,,,,,False,,,,,,,https://www.linkedin.com/company/nvidia,,,,,,,,,,,,
+14,li-4370317193,linkedin,https://www.linkedin.com/jobs/view/4370317193,,Software Engineer (New Grads) - San Francisco,Giga,"San Francisco, CA",2026-03-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/gigaml,,,,,,,,,,,,
+15,li-4332086664,linkedin,https://www.linkedin.com/jobs/view/4332086664,,"Agent Engineer (New Grad, Summer 2026)",Assort Health,"San Francisco, CA",2026-03-02,,,,,,,False,,,,,,,https://www.linkedin.com/company/assorthealth,,,,,,,,,,,,
+16,li-4224451945,linkedin,https://www.linkedin.com/jobs/view/4224451945,,"Senior Machine Learning Engineer, Perception",PlusAI,"Santa Clara, CA",,,,,,,,False,,,,,,,https://www.linkedin.com/company/plusai,,,,,,,,,,,,
+17,li-4381149601,linkedin,https://www.linkedin.com/jobs/view/4381149601,,CAD Engineer - New College Grad 2026,Lensa,"Santa Clara, CA",,,,,,,,False,,,,,,,https://www.linkedin.com/company/lensa,,,,,,,,,,,,
+18,li-4381162940,linkedin,https://www.linkedin.com/jobs/view/4381162940,,"Firmware Engineer, Memory Subsystem - New College Grad 2026",NVIDIA,"Santa Clara, CA",,,,,,,,False,,,,,,,https://www.linkedin.com/company/nvidia,,,,,,,,,,,,
